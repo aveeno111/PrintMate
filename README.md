@@ -11,6 +11,17 @@ A native Mac app for printing, scanning and copying, without your printer maker'
 - **Copy** straight from the scanner to paper.
 - **Check** ink, loaded paper and running jobs.
 
+## Download
+
+**[Download the latest version](https://github.com/aveeno111/PrintMate/releases/latest)** (macOS 26 or later, Apple silicon and Intel)
+
+1. Download `PrintMate-1.0.zip` and double-click it to unzip.
+2. Drag **PrintMate** into your Applications folder, and open it from there.
+3. macOS will say it can't check the app, because it is not signed with a paid Apple Developer account. Click **Done**, go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. You only do this once.
+4. When macOS asks, allow PrintMate to find devices on your local network. Scanning needs this.
+
+If you would rather not skip that check, you can [build it yourself](#build-it).
+
 ## What you need
 
 - macOS 26 or later
